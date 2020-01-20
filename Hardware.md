@@ -15,8 +15,14 @@ Also implemented (but not tested):
 
 Implementation needs HEVC Main10 (10 bit per channel) with [P010LE pixel](https://github.com/bmegli/hardware-video-encoder/issues/18#issuecomment-569501602) format support.
 
+For this project you are interested in Decoding.\
+Encoding for reference (you will need it for source of data).
+
 |                     | Intel           | AMD        | Nvidia                 | 
--------------------------------------------------------------------------------
-| Decoding side       | >= Apollo Lake  |  GCN4      |      ?                 |
+|---------------------|-----------------|------------|------------------------|
+| Decoding            | >= Apollo Lake  |  GCN4      |      ?                 |
+| Encoding            | >= Kaby Lake    |  ?         |      ?                 |
 | Technology          |  VAAPI          |  VAAPI     |      ?                 |
 | Tested              |  yes            |  no        |    no                  |
+
+
