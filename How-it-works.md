@@ -22,7 +22,7 @@ Native library has functions that share frame/point cloud data under mutex.
 
 Example:
 - `nhvd_frame_begin` function shares data under mutex
-- `hnvd_frame_end` function releases the mutex
+- `nhvd_frame_end` function releases the mutex
 
 Unity side in `LateUpdate` script calls `begin` and `end` function. Between those calls it fills Texture data with native memory (never touched from managed side).
 
