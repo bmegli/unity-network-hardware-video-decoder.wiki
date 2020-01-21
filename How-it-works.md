@@ -42,6 +42,6 @@ The array is:
 - and wrapped with `NativeArrayUnsafeUtility.ConvertExistingDataToNativeArray`
 - used for filling Mesh with `Mesh::SetVertices(NativeArray<T> inVertices)`
 
-This again never touches data from native side and never copies data.
+This again never touches data from managed side and never copies data.
 
 Both Video and PointCloud pipelines are graphics API agnostic (OpenGL, DirectX, Vulkan, etc.), this is left as responsibility of Unity.
