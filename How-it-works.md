@@ -1,7 +1,7 @@
 ## Overview
 
 Native plugin (NHVD) is responsible for:
-- receiving video data on UDP port ([MLSP](https://github.com/bmegli/hardware-video-streaming) library)
+- receiving video data on UDP port ([MLSP](https://github.com/bmegli/minimal-latency-streaming-protocol) library)
 - hardware video decoding ([HVD](https://github.com/bmegli/hardware-video-decoder) library)
 - optionally unprojecting depth map to point cloud ([HDU](https://github.com/bmegli/hardware-depth-unprojector) library )
 - serving latest video frame/point cloud through easy interface
