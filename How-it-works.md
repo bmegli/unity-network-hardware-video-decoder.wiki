@@ -30,17 +30,19 @@ Data is never copied on both native and managed sides.
 
 ### Point clouds
 
-Point clouds are streamed as depth maps.
+Point clouds are streamed as depth maps with optional greyscale color.
 
-For explanation of encoding see [realsense-depth-to-vaapi-hevc10](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/How-it-works)
+For explanation of depth encoding see [realsense-depth-to-vaapi-hevc10](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/How-it-works).
 
 After hardware decoding there is additional step with unprojection (Depth to Point Cloud).
-The depth data is unprojected to Unity compatible float3 array.
+The depth data is unprojected to Unity compatible `float3` array and `color32` array.
 
-The array is:
+The arrays are:
 - shared between `begin` and `end` functions
-- and wrapped with `NativeArrayUnsafeUtility.ConvertExistingDataToNativeArray`
-- used for filling Mesh with `Mesh::SetVertices(NativeArray<T> inVertices)`
+- wrapped with `NativeArrayUnsafeUtility.ConvertExistingDataToNativeArray`
+- used for filling Mesh with:
+   - `Mesh::SetVertices(NativeArray<T> vertices)`
+   - `Mesh::SetColors(NativeArray<T> colors)`
 
 This again never touches data from managed side and never copies data.
 
