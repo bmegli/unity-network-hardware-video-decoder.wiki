@@ -41,9 +41,10 @@ The arrays are:
 - shared between `begin` and `end` functions
 - wrapped with `NativeArrayUnsafeUtility.ConvertExistingDataToNativeArray`
 - used for filling Mesh with:
-   - `Mesh::SetVertices(NativeArray<T> vertices)`
-   - `Mesh::SetColors(NativeArray<T> colors)`
+   - [`Mesh::SetVertices(NativeArray<T> vertices)`](https://docs.unity3d.com/2019.3/Documentation/ScriptReference/Mesh.SetVertices.html) (Unity 2019.3)
+   - [`Mesh::SetColors(NativeArray<T> colors)`](https://docs.unity3d.com/2019.3/Documentation/ScriptReference/Mesh.SetColors.html) (Unity 2019.3)
 
 This again never touches data from managed side and never copies data.
 
 Both Video and PointCloud pipelines are graphics API agnostic (OpenGL, DirectX, Vulkan, etc.), this is left as responsibility of Unity.
+
