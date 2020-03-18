@@ -1,5 +1,7 @@
 Hardware dependencies are introduced through [HVD](https://github.com/bmegli/hardware-video-decoder) library.
 
+There is complex interplay between hardware and OS support not reflected below. See [HVE issue](https://github.com/bmegli/hardware-video-encoder/issues/21) for now.
+
 ## Video
 
 VAAPI was tested with Kaby Lake.
