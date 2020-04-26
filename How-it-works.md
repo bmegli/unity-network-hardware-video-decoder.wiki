@@ -32,9 +32,9 @@ Data is never copied on both native and managed sides.
 
 Point clouds are streamed as depth maps with optional greyscale color.
 
-See [depth encoding](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/How-it-works#the-encoding) and [infrared encoding](https://github.com/bmegli/realsense-network-hardware-video-encoder/wiki/Infrared-encoding-in-P010LE-UV-plane) explanations.
+See [depth encoding](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/How-it-works#the-encoding) and [infrared encoding](https://github.com/bmegli/realsense-network-hardware-video-encoder/wiki/How-it-works#encoding-pipelines) explanations.
 
-After hardware decoding there is additional step with [unprojection](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/Decoding) and [color mapping](https://github.com/bmegli/realsense-network-hardware-video-encoder/wiki/Infrared-encoding-in-P010LE-UV-plane#decoding).\
+After hardware decoding there is additional step with [unprojection](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/Decoding) and color mapping.\
 The data is unprojected to Unity compatible `float3` array and `color32` array.
 
 The arrays are:
