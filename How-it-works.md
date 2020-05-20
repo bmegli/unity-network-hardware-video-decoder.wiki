@@ -1,13 +1,12 @@
 ## Overview
 
-Native plugin (NHVD) is responsible for:
-- receiving video data on UDP port ([MLSP](https://github.com/bmegli/minimal-latency-streaming-protocol) library)
-- hardware video decoding ([HVD](https://github.com/bmegli/hardware-video-decoder) library)
+Native plugin [unhvd-native](https://github.com/bmegli/unhvd-native) is responsible for:
+- receiving video data on UDP port and hardware decoding ([NHVD](https://github.com/bmegli/network-hardware-video-decoder) library)
 - optionally unprojecting depth map to point cloud ([HDU](https://github.com/bmegli/hardware-depth-unprojector) library )
 - serving latest video frame/point cloud through easy interface
 
 Unity side:
-- `NHVD` script is a wrapper around native [NHVD](https://github.com/bmegli/network-hardware-video-decoder) library
+- `UNHVD` script is a wrapper around native [unhvd-native](https://github.com/bmegli/unhvd-native) library
 - `RawImageVideoRenderer` script may be used for streaming to UI
 - `VideoRenderer` script may be used for streaming to scene object
 - `PointCloudRenderer` script may be used for streaming point clouds
@@ -21,8 +20,8 @@ Native library has a worker thread that collects frames from network, pushes fra
 Native library has functions that share frame/point cloud data under mutex.
 
 Example:
-- `nhvd_frame_begin` function shares data under mutex
-- `nhvd_frame_end` function releases the mutex
+- `unhvd_frame_begin` function shares data under mutex
+- `unhvd_frame_end` function releases the mutex
 
 Unity side in `LateUpdate` script calls `begin` and `end` function. Between those calls it fills Texture data with native memory (never touched from managed side).
 
