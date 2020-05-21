@@ -17,7 +17,7 @@ Unity side:
 
 Native library has a worker thread that collects frames from network, pushes frames to hardware for decoding.
 
-Native library has functions that share frame/point cloud data under mutex.
+Native library has functions that share frame data under mutex.
 
 Example:
 - `unhvd_frame_begin` function shares data under mutex
