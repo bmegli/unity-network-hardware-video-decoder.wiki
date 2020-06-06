@@ -1,7 +1,7 @@
 ## Overview
 
 Native plugin [unhvd-native](https://github.com/bmegli/unhvd-native) is responsible for:
-- receiving video data on UDP port and hardware decoding ([NHVD](https://github.com/bmegli/network-hardware-video-decoder) library)
+- receiving video/depth data on UDP port and hardware decoding ([NHVD](https://github.com/bmegli/network-hardware-video-decoder) library)
 - optionally unprojecting depth map to point cloud ([HDU](https://github.com/bmegli/hardware-depth-unprojector) library )
 - serving latest video frame/point cloud through easy interface
 
@@ -29,7 +29,7 @@ Data is never copied on both native and managed sides.
 
 ### Point clouds
 
-Point clouds are streamed as depth maps with optional greyscale color.
+Point clouds are streamed as depth maps with optional color.
 
 See [depth encoding](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/How-it-works#the-encoding) and [infrared encoding](https://github.com/bmegli/realsense-ir-to-vaapi-h264/wiki/How-it-works#the-encoding) explanations.
 
@@ -45,5 +45,5 @@ The arrays are:
 
 This again never touches data from managed side and never copies data.
 
-Both Video and PointCloud pipelines are graphics API agnostic (OpenGL, DirectX, Vulkan, etc.), this is left as responsibility of Unity.
+Both Video and PointCloud pipelines are graphics API agnostic (OpenGL, DirectX, Vulkan, etc.). This is left as responsibility of Unity.
 
