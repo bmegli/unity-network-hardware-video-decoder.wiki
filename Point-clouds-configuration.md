@@ -23,7 +23,7 @@ Alignment and its direction has [consequences](https://github.com/bmegli/realsen
 - the decision what resolutions to use for depth/RGB
 - the responsibility to configure intrinsics accordingly
 
-There is [no alignment problem](https://github.com/bmegli/realsense-network-hardware-video-encoder/issues/15#issuecomment-639012073) for infrared texture depth.
+There is [no alignment problem](https://github.com/bmegli/realsense-network-hardware-video-encoder/issues/15#issuecomment-639012073) for infrared textured depth.
 
 ### Depth units
 
