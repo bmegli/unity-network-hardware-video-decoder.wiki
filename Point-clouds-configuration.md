@@ -69,8 +69,8 @@ Some options are only set on [RNHVE](https://github.com/bmegli/realsense-network
 - follow general Realsense best-practices (e.g. calibration)
 - tune Realsense [resolution](https://github.com/bmegli/realsense-network-hardware-video-encoder/issues/15#issuecomment-639009896)
 - update Realsense firmware (>= 5.12.1.0 unlocks more Depth Units options)
-- tune Realsense Depth Units in RNHVE and UNHVD
-- set depth min_margin in UNHVD to match your Realsense device MinZ
+- tune Realsense [depth units](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/How-it-works#depth-units) in RNHVE and UNHVD
+- set depth [min_margin](https://github.com/bmegli/unity-network-hardware-video-decoder/issues/13#issuecomment-633043660) in UNHVD to match your Realsense device MinZ
 - tune encoding bitrate in RNHVE CLI
 - tune encoding options in RNHVE code (e.g. increase B frames)
-- aligning depth to color gives visually better effect
+- aligning [depth to color](https://github.com/bmegli/realsense-network-hardware-video-encoder/issues/15#issuecomment-639015776) gives visually better effect
