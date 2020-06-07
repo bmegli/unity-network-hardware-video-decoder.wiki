@@ -73,3 +73,4 @@ Some options are only set on [RNHVE](https://github.com/bmegli/realsense-network
 - set depth min_margin in UNHVD to match your Realsense device MinZ
 - tune encoding bitrate in RNHVE CLI
 - tune encoding options in RNHVE code (e.g. increase B frames)
+- aligning depth to color gives visually better effect
