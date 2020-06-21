@@ -13,7 +13,9 @@ Notes:
 - streaming infrared textured
    - requires additional texture encoding
    - which adds delay of [10 ms order](https://github.com/bmegli/realsense-network-hardware-video-encoder/issues/12#issuecomment-621357898)
+   - which is [mitigated](https://github.com/bmegli/minimal-latency-streaming-protocol/issues/12) by sending depth data during texture encoding
 - streaming colored textured
    - requires additional alignment
    - which adds delay of [10 ms order](https://github.com/bmegli/realsense-network-hardware-video-encoder/issues/18#issuecomment-641513329)
+
 
