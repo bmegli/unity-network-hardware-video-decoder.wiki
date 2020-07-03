@@ -12,7 +12,7 @@ Even the same camera model (e.g. - two D345s) differ in intrinsics due to manufa
 
 ### Alignment
 
-For D400 cameras depth is generated from infrared streams. IR sensors and RGB sensor are in different physical locations and have different characteristics. The problem of matching RGB sensor data with depth data is called alignment. For textured point clouds UNHVD expects aligned data. Alignment may be performed in two directions:
+For D400 and L515 cameras depth is generated from infrared streams. IR sensors and RGB sensor are in different physical locations and have different characteristics. The problem of matching RGB sensor data with depth data is called alignment. For textured point clouds UNHVD expects aligned data. Alignment may be performed in two directions:
 - depth to color
 - color to depth
 
@@ -73,4 +73,5 @@ Some options are only set on [RNHVE](https://github.com/bmegli/realsense-network
 - set depth [min_margin](https://github.com/bmegli/unity-network-hardware-video-decoder/issues/13#issuecomment-633043660) in UNHVD to match your Realsense device MinZ
 - tune encoding bitrate in RNHVE CLI
 - tune encoding options in RNHVE code (e.g. increase B frames)
-- aligning [depth to color](https://github.com/bmegli/realsense-network-hardware-video-encoder/issues/15#issuecomment-639015776) gives visually better effect
+- aligning [depth to color](https://github.com/bmegli/realsense-network-hardware-video-encoder/issues/15#issuecomment-639015776) seems to give visually better effect
+- use librealsense preset json configuration in RNHVE CLI
