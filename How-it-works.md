@@ -25,7 +25,7 @@ Example:
 
 Unity side in `LateUpdate` script calls `begin` and `end` function. Between those calls it fills Texture data with native memory (never touched from managed side).
 
-Data is never copied on both native and managed sides.
+Data is never copied on native library side and managed Unity side.
 
 ### Point clouds
 
