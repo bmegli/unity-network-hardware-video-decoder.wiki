@@ -34,16 +34,15 @@ Point clouds are streamed as depth maps with optional color.
 See [depth encoding](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/How-it-works#the-encoding) and [infrared encoding](https://github.com/bmegli/realsense-ir-to-vaapi-h264/wiki/How-it-works#the-encoding) explanations.
 
 After hardware decoding there is additional step with [unprojection](https://github.com/bmegli/realsense-depth-to-vaapi-hevc10/wiki/Decoding) and color mapping.\
-The data is unprojected to Unity compatible `float3` array and `color32` array.
+The data is unprojected to Unity compatible `float3` and `color32` arrays. \
+Same internal mesh data layout is set in Unity with [`Mesh.SetVertexBufferParams`](https://docs.unity3d.com/2019.3/Documentation/ScriptReference/Mesh.SetVertexBufferParams.html) (Unity 2019.3)
 
 The arrays are:
 - shared between `begin` and `end` functions
-- wrapped with `NativeArrayUnsafeUtility.ConvertExistingDataToNativeArray`
-- used for filling Mesh with:
-   - [`Mesh::SetVertices(NativeArray<T> vertices)`](https://docs.unity3d.com/2019.3/Documentation/ScriptReference/Mesh.SetVertices.html) (Unity 2019.3)
-   - [`Mesh::SetColors(NativeArray<T> colors)`](https://docs.unity3d.com/2019.3/Documentation/ScriptReference/Mesh.SetColors.html) (Unity 2019.3)
+- wrapped with [`NativeArrayUnsafeUtility.ConvertExistingDataToNativeArray`](https://docs.unity3d.com/2019.3/Documentation/ScriptReference/Unity.Collections.LowLevel.Unsafe.NativeArrayUnsafeUtility.ConvertExistingDataToNativeArray.html)
+- used for filling Mesh with [`Mesh.SetVertexBufferData(NativeArray<T>, ... )`](https://docs.unity3d.com/2019.3/Documentation/ScriptReference/Mesh.SetVertexBufferData.html) (Unity 2019.3)
 
-This again never touches or copies data from managed side.
+This never touches or copies data from managed side. 
 
 Both Video and PointCloud pipelines are graphics API agnostic (OpenGL, DirectX, Vulkan, etc.). This is left as responsibility of Unity.
 
