@@ -39,10 +39,10 @@ Configuring margins has benefit of removing some [depth encoding artifacts](http
 
 ## Configuration
 
-For now the configuration is performed in `PointCloud` [`PointCloudRenderer`](https://github.com/bmegli/unity-network-hardware-video-decoder/blob/master/Assets/PointCloudRenderer.cs#L46) source with `unhvd_depth_config` and `unhvd_hw_config`.
+For now the configuration is performed in `PointCloud` [`PointCloudRenderer`](https://github.com/bmegli/unity-network-hardware-video-decoder/blob/master/Assets/PointCloudRenderer.cs#L46) source with `DepthConfig` and `unhvd_hw_config`.
 
 ```C#
-public struct unhvd_depth_config
+public struct DepthConfig
 {	
    public float ppx;
    public float ppy;
